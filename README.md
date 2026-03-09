@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi 👋 I'm Ummar Farooq
 
-<!--
-**ummarfarooq-ai/ummarfarooq-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 AI & Python Developer  
+📊 Interested in Data Visualization  
+🤖 Learning Machine Learning  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+
+I am passionate about Artificial Intelligence, Python programming, and building data-driven applications.  
+Currently I am focusing on improving my skills in machine learning, data analysis, and automation.
+
+---
+
+## 🛠 Skills
+
+- Python
+- SQL
+- Data Analysis
+- AI Tools
+- Git & GitHub
+
+---
+
+## 📚 Currently Learning
+
+- Machine Learning
+- Data Visualization
+- AI Development
+
+---
+
+## 🎯 Goals
+
+- Become a professional AI Developer  
+- Contribute to open-source projects  
+- Build real-world AI applications
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com
+- GitHub: https://github.com/ummar-farooq
+
+---
+
+⭐ Thanks for visiting my profile!
